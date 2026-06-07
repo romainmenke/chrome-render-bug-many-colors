@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<title>Colors</title>
+		<style>
+			.container {
+				display: flex;
+				flex-direction: row;
+				flex-wrap: wrap;
+			}
+
+			.swatch {
+				width: 50px;
+				height: 50px;
+				margin: 5px;
+			}
+
+			#a-0 {
+				background-color: lab( calc(-infinity) none 115.031876 );
+			}
+
+			#a-1 {
+				background-color: oklch( none calc(0.177778 + 0.014617) calc(186.604296) );
+			}
+
+			#a-2 {
+				background-color: oklab( none none -0.126975 / 0.288279 );
+			}
+
+			#a-3 {
+				background-color: contrast-color(color( xyz-d65 0.762692 calc(0.698993) none ));
+			}
+
+			#a-4 {
+				background-color: hwb( from color( from color( rec2020 0.011269 0.333333 none ) prophoto-rgb 0 0 none ) b 100 h );
+			}
+
+			#a-5 {
+				background-color: hsl( calc(48.946491 * -1.684194) 0 none );
+			}
+
+			#a-6 {
+				background-color: hsl( from color( display-p3-linear calc(3 / 0.726227) none none ) s 52.432117 33.239112 / none );
+			}
+
+			#a-7 {
+				background-color: color-mix( in rec2020 , color( display-p3 0.150544 0.218514 none ) , color( display-p3-linear 0.743769 calc(-infinity) none ) 64.315083% );
+			}
+
+			#a-8 {
+				background-color: rgb( none calc(nan) none );
+			}
+
+			#a-9 {
+				background-color: lab( from color( from color( xyz 1 0 1 / 0.615939 ) srgb-linear b calc(infinity) b ) none calc(e) calc(-105.696684) );
+			}
+
+			#a-10 {
+				background-color: oklch( none none none );
+			}
+
+			#a-11 {
+				background-color: hwb( from color( from color( from color( xyz-d65 0 0.160498 calc(-infinity) / 0.99003 ) display-p3-linear none calc(alpha * 4.411546) b / r ) xyz-d50 z x calc(nan) ) 360 63.745236 none / 0.209538 );
+			}
+
+			#a-12 {
+				background-color: color-mix( in a98-rgb , color( prophoto-rgb calc(-infinity) calc(calc(-infinity) * -2) calc(1.5 - 1) ) , color( srgb-linear 0.668085 calc(calc(0) - 0) calc(-infinity) ) 67.011895% );
+			}
+
+			#a-13 {
+				background-color: rgb( 0 none 17.896758 );
+			}
+
+			#a-14 {
+				background-color: lch( 0 calc(0 * -2) none );
+			}
+
+			#a-15 {
+				background-color: hsl( 178.249841 0 none );
+			}
+
+			#a-16 {
+				background-color: color-mix( in oklab , color( from color( srgb 0.128278 calc(0.127897 * 5.304284) 0.5 ) xyz-d65 calc(calc(calc(pi))) z none ) 53.821993%, color( xyz none none 0.5 ) );
+			}
+
+			#a-17 {
+				background-color: rgb( calc(calc(nan) - calc(-infinity)) none 186.428349 );
+			}
+
+			#a-18 {
+				background-color: lab( 41.883939 calc(calc(-281.25 - -187.096864) - calc(calc(-54.329762 * -0.781825) - -281.25)) 118.885092 );
+			}
+
+			#a-19 {
+				background-color: oklab( 0.66464 calc(-infinity) -0.133333 );
+			}
+
+			#a-20 {
+				background-color: color( from color( display-p3 1 0.617891 0.806507 / calc(63.234604% - 65.055265%) ) rec2020 calc(alpha / 2.903084) 0.883839 calc(calc(calc(4.058971 / -1) - b)) / calc(g - 0.519237) );
+			}
+
+			#a-21 {
+				background-color: hsl( 6.391982 91.799488 calc(calc(e) * 0.975844) );
+			}
+
+			#a-22 {
+				background-color: oklab( 0.370339 -0.231782 -0.4 );
+			}
+
+			#a-23 {
+				background-color: oklab( 0 0.386604 none / 0.15156 );
+			}
+
+			#a-24 {
+				background-color: color( srgb-linear 0 0.006277 none );
+			}
+
+			#a-25 {
+				background-color: lab( 68.061239 -59.753301 -0.122084 );
+			}
+
+			#a-26 {
+				background-color: hwb( 11.644747 40.747926 calc(-infinity) );
+			}
+
+			#a-27 {
+				background-color: hwb( 298.862008 0 none );
+			}
+
+			#a-28 {
+				background-color: rgb( from color( display-p3 none calc(infinity) 0.160193 ) none none none );
+			}
+
+			#a-29 {
+				background-color: oklab( from color( srgb-linear none 0.278294 0.559418 ) calc(1.5 - l) 0.294342 -0.030998 );
+			}
+
+			#a-30 {
+				background-color: oklch( 0 calc(calc(0.739204 + 0.318713) / -0.683143) 205.152072 );
+			}
+
+			#a-31 {
+				background-color: lch( 59.040688 106.991533 none / 3.686151% );
+			}
+
+			#a-32 {
+				background-color: color-mix( in a98-rgb , color( xyz none calc(infinity) calc(calc(calc(0) + 0.826959) - 0.212183) ) , color( from color( xyz-d50 calc(calc(calc(0.744799 + 0.5) - 1.540307) - 0.115449) calc(-infinity) 1 ) xyz-d50 z 0.333333 calc(calc(-infinity) + 0.247516) ) );
+			}
+
+			#a-33 {
+				background-color: oklch( 0.652432 0.049889 none );
+			}
+
+			#a-34 {
+				background-color: oklch( 0.710702 0.103328 calc(calc(62.456759) * 5.398878) );
+			}
+
+			#a-35 {
+				background-color: lch( 0 calc(calc(5.258192 * -1.07789)) calc(e) );
+			}
+
+			#a-36 {
+				background-color: color( a98-rgb 0 none calc(nan) );
+			}
+
+			#a-37 {
+				background-color: hwb( 4.664474 calc(infinity) none );
+			}
+
+			#a-38 {
+				background-color: hwb( 212.430053 26.067463 36.100039 );
+			}
+
+			#a-39 {
+				background-color: rgb( from color( xyz-d50 0 none 0 ) none calc(calc(0 * g) / calc(calc(g) / 4)) none );
+			}
+
+			#a-40 {
+				background-color: rgb( 249.65748 127.5 127.5 );
+			}
+
+			#a-41 {
+				background-color: rgb( from color( xyz 0.248213 0.505477 0.230622 ) 0 69.499858 none );
+			}
+
+			#a-42 {
+				background-color: rgb( 74.416721 calc(35.320663 * calc(calc(calc(pi)))) 255 / 21.417735% );
+			}
+
+			#a-43 {
+				background-color: color( xyz-d65 none calc(e) none );
+			}
+
+			#a-44 {
+				background-color: lab( 22.116412 none calc(nan) );
+			}
+
+			#a-45 {
+				background-color: rgb( calc(-infinity) calc(-infinity) calc(calc(calc(pi) - 1147.5) / 2.415586) );
+			}
+
+			#a-46 {
+				background-color: color( from color( prophoto-rgb calc(calc(nan) - calc(nan)) calc(nan) 0.922517 ) display-p3-linear 1 0.992971 none / calc(0.604941 + 0.336927) );
+			}
+
+			#a-47 {
+				background-color: color-mix( in srgb , color( from color( xyz-d65 0.410017 0.348502 0.721817 ) a98-rgb r g g ) 90.413509%, color( from color( srgb-linear none none 0.381536 ) rec2020 0 0.5 calc(0.1 * calc(calc(g / b) + 4.666666666666667)) ) 70.223156% );
+			}
+
+			#a-48 {
+				background-color: hwb( 335.158516 67.268196 none );
+			}
+
+			#a-49 {
+				background-color: rgb( 255 189.646122 127.5 / 0.311675 );
+			}
+
+			#a-50 {
+				background-color: hwb( 198.52527 50 0 );
+			}
+
+			#a-51 {
+				background-color: rgb( none 255 127.5 );
+			}
+
+			#a-52 {
+				background-color: oklab( from color( prophoto-rgb 0.441051 0.878318 calc(nan) ) 0.308061 a 0.4 / none );
+			}
+
+			#a-53 {
+				background-color: hwb( from color( from color( xyz-d50 0.584556 calc(nan) none ) display-p3 0.642827 b 0.263102 ) calc(e) h alpha );
+			}
+
+			#a-54 {
+				background-color: hsl( calc(pi) 80.36568 57.561166 / 0 );
+			}
+
+			#a-55 {
+				background-color: oklab( from color( srgb none 0.597758 0.650862 ) 0 none calc(-0.152538 + 0.088889) );
+			}
+
+			#a-56 {
+				background-color: hwb( calc(nan) 100 82.014276 );
+			}
+
+			#a-57 {
+				background-color: hwb( none none none );
+			}
+
+			#a-58 {
+				background-color: hsl( none none calc(calc(-infinity) + 61.019814) );
+			}
+
+			#a-59 {
+				background-color: hwb( none 1.173827 none );
+			}
+
+			#a-60 {
+				background-color: hsl( 0 calc(calc(pi) - 0.989197) calc(85.238143) / calc(calc(nan) - calc(nan)) );
+			}
+
+			#a-61 {
+				background-color: lch( 86.905008 calc(nan) calc(323.758127 - 15.390584) );
+			}
+
+			#a-62 {
+				background-color: lch( from color( from color( xyz 0.666667 calc(0.840922 - 0.250218) 0.359488 ) a98-rgb none r b ) 58.376717 109.110101 calc(72 * c) / calc(0.856238 - 1.265527) );
+			}
+
+			#a-63 {
+				background-color: color( xyz calc(calc(1.665258 / calc(2 / -1)) - calc(-infinity)) calc(infinity) 0.408436 );
+			}
+
+			#a-64 {
+				background-color: color( srgb calc(0.376079 + 0.081371) none none );
+			}
+
+			#a-65 {
+				background-color: color-mix( in oklab , color( from color( display-p3-linear 1 0.979244 calc(0.812935) ) xyz-d50 0 x 0.77756 ) 14.284728%, color( from color( xyz-d50 0 0.745127 calc(calc(infinity) / calc(5.873475 - calc(e))) ) prophoto-rgb 0.90853 0.785558 calc(pi) ) 35.509657% );
+			}
+
+			#a-66 {
+				background-color: lch( 100 150 72.33687 );
+			}
+
+			#a-67 {
+				background-color: rgb( calc(e) none calc(559.565422 / 0.52725) );
+			}
+
+			#a-68 {
+				background-color: lch( 34.285015 125.538799 267.071871 );
+			}
+
+			#a-69 {
+				background-color: color-mix( in xyz-d50 , color( xyz-d65 calc(0.848889) 0.232311 0 ) 90.539985%, color( from color( srgb-linear 0 0.5 calc(-infinity) ) prophoto-rgb r calc(nan) 0.333333 / none ) );
+			}
+
+			#a-70 {
+				background-color: lch( 89.241821 0 274.276493 );
+			}
+
+			#a-71 {
+				background-color: oklab( from color( display-p3-linear calc(nan) 0 0 ) none -0.221455 none );
+			}
+
+			#a-72 {
+				background-color: hwb( from color( from color( xyz-d65 none calc(calc(calc(0.132632 - 0.30000000000000004)) * 7) 0 / calc(1.794903 / calc(infinity)) ) display-p3 0.37868 0.7419 calc(calc(-infinity)) ) 240 none 0 );
+			}
+
+			#a-73 {
+				background-color: hwb( 264.267282 72.105058 9.160182 );
+			}
+
+			#a-74 {
+				background-color: lab( none none none );
+			}
+
+			#a-75 {
+				background-color: lab( 58.771554 125 80.953989 );
+			}
+
+			#a-76 {
+				background-color: hwb( 40.624484 100 calc(0 - 142.559245) );
+			}
+
+			#a-77 {
+				background-color: contrast-color(color( prophoto-rgb calc(0) calc(0 / 3.044143) calc(0.973411 - 0.849421) / calc(calc(-infinity) - calc(-infinity)) ));
+			}
+
+			#a-78 {
+				background-color: rgb( none 0 32.712576 );
+			}
+
+			#a-79 {
+				background-color: rgb( calc(calc(calc(pi)) / -1) 14.904729 254.234378 );
+			}
+
+			#a-80 {
+				background-color: hsl( 0 93.622546 none / 0.230555 );
+			}
+
+			#a-81 {
+				background-color: oklch( from color( xyz-d50 calc(pi) 1 none ) c 0.243323 c );
+			}
+
+			#a-82 {
+				background-color: lab( none 24.379999 none );
+			}
+
+			#a-83 {
+				background-color: color-mix( in srgb , color( from color( srgb 0.37542 calc(nan) 0.347665 ) display-p3 none 0 0.613783 ) 98.198503%, color( srgb 0.918315 calc(e) calc(calc(pi) + 0) ) );
+			}
+
+			#a-84 {
+				background-color: oklch( 0 0.058125 none );
+			}
+
+			#a-85 {
+				background-color: lab( 51.72743 -125 121.70751 );
+			}
+
+			#a-86 {
+				background-color: oklch( 0.988515 0 none );
+			}
+
+			#a-87 {
+				background-color: lch( from color( xyz-d65 0.133225 none calc(nan) ) 0 126.71543 calc(calc(0 + 28.463307) * calc(calc(2.1 * -1.054282) - 8.316522)) / none );
+			}
+
+			#a-88 {
+				background-color: hsl( calc(34.96137 / 3.462532) 60.689491 none / calc(0.084216 - calc(e)) );
+			}
+
+			#a-89 {
+				background-color: lch( from color( xyz-d50 0 0 0.017486 ) none c none );
+			}
+
+			#a-90 {
+				background-color: color-mix( in srgb , color( xyz-d65 calc(pi) 1 none ) , color( display-p3-linear calc(nan) 0.630938 0.653743 ) 25.684809% );
+			}
+
+			#a-91 {
+				background-color: contrast-color(color( from color( from color( display-p3-linear 0.227954 calc(1.855877 / -0.337386) 0.120531 ) a98-rgb r 0.405301 alpha ) display-p3 calc(calc(calc(3.375 - g) - 0) - r) 1 0.786298 ));
+			}
+
+			#a-92 {
+				background-color: oklab( none -0.4 0.045315 / 71.31018% );
+			}
+
+			#a-93 {
+				background-color: oklab( 1 calc(nan) 0.186245 );
+			}
+
+			#a-94 {
+				background-color: hwb( 49.366902 calc(infinity) 28.859095 );
+			}
+
+			#a-95 {
+				background-color: lab( none -125 102.072218 );
+			}
+
+			#a-96 {
+				background-color: oklch( 0.307318 0 22.606385 );
+			}
+
+			#a-97 {
+				background-color: hsl( calc(0 + 240) 0 calc(nan) );
+			}
+
+			#a-98 {
+				background-color: oklch( from color( srgb-linear 0 0.680998 0.061651 ) 0.900301 0.04295 180 );
+			}
+
+			#a-99 {
+				background-color: color( xyz-d50 0.40643 1 none / 88.782495% );
+			}
+		</style>
+	</head>
+	<body>
+		<div class="container">
+			<div id="a-0" class="swatch"></div>
+			<div id="a-1" class="swatch"></div>
+			<div id="a-2" class="swatch"></div>
+			<div id="a-3" class="swatch"></div>
+			<div id="a-4" class="swatch"></div>
+			<div id="a-5" class="swatch"></div>
+			<div id="a-6" class="swatch"></div>
+			<div id="a-7" class="swatch"></div>
+			<div id="a-8" class="swatch"></div>
+			<div id="a-9" class="swatch"></div>
+			<div id="a-10" class="swatch"></div>
+			<div id="a-11" class="swatch"></div>
+			<div id="a-12" class="swatch"></div>
+			<div id="a-13" class="swatch"></div>
+			<div id="a-14" class="swatch"></div>
+			<div id="a-15" class="swatch"></div>
+			<div id="a-16" class="swatch"></div>
+			<div id="a-17" class="swatch"></div>
+			<div id="a-18" class="swatch"></div>
+			<div id="a-19" class="swatch"></div>
+			<div id="a-20" class="swatch"></div>
+			<div id="a-21" class="swatch"></div>
+			<div id="a-22" class="swatch"></div>
+			<div id="a-23" class="swatch"></div>
+			<div id="a-24" class="swatch"></div>
+			<div id="a-25" class="swatch"></div>
+			<div id="a-26" class="swatch"></div>
+			<div id="a-27" class="swatch"></div>
+			<div id="a-28" class="swatch"></div>
+			<div id="a-29" class="swatch"></div>
+			<div id="a-30" class="swatch"></div>
+			<div id="a-31" class="swatch"></div>
+			<div id="a-32" class="swatch"></div>
+			<div id="a-33" class="swatch"></div>
+			<div id="a-34" class="swatch"></div>
+			<div id="a-35" class="swatch"></div>
+			<div id="a-36" class="swatch"></div>
+			<div id="a-37" class="swatch"></div>
+			<div id="a-38" class="swatch"></div>
+			<div id="a-39" class="swatch"></div>
+			<div id="a-40" class="swatch"></div>
+			<div id="a-41" class="swatch"></div>
+			<div id="a-42" class="swatch"></div>
+			<div id="a-43" class="swatch"></div>
+			<div id="a-44" class="swatch"></div>
+			<div id="a-45" class="swatch"></div>
+			<div id="a-46" class="swatch"></div>
+			<div id="a-47" class="swatch"></div>
+			<div id="a-48" class="swatch"></div>
+			<div id="a-49" class="swatch"></div>
+			<div id="a-50" class="swatch"></div>
+			<div id="a-51" class="swatch"></div>
+			<div id="a-52" class="swatch"></div>
+			<div id="a-53" class="swatch"></div>
+			<div id="a-54" class="swatch"></div>
+			<div id="a-55" class="swatch"></div>
+			<div id="a-56" class="swatch"></div>
+			<div id="a-57" class="swatch"></div>
+			<div id="a-58" class="swatch"></div>
+			<div id="a-59" class="swatch"></div>
+			<div id="a-60" class="swatch"></div>
+			<div id="a-61" class="swatch"></div>
+			<div id="a-62" class="swatch"></div>
+			<div id="a-63" class="swatch"></div>
+			<div id="a-64" class="swatch"></div>
+			<div id="a-65" class="swatch"></div>
+			<div id="a-66" class="swatch"></div>
+			<div id="a-67" class="swatch"></div>
+			<div id="a-68" class="swatch"></div>
+			<div id="a-69" class="swatch"></div>
+			<div id="a-70" class="swatch"></div>
+			<div id="a-71" class="swatch"></div>
+			<div id="a-72" class="swatch"></div>
+			<div id="a-73" class="swatch"></div>
+			<div id="a-74" class="swatch"></div>
+			<div id="a-75" class="swatch"></div>
+			<div id="a-76" class="swatch"></div>
+			<div id="a-77" class="swatch"></div>
+			<div id="a-78" class="swatch"></div>
+			<div id="a-79" class="swatch"></div>
+			<div id="a-80" class="swatch"></div>
+			<div id="a-81" class="swatch"></div>
+			<div id="a-82" class="swatch"></div>
+			<div id="a-83" class="swatch"></div>
+			<div id="a-84" class="swatch"></div>
+			<div id="a-85" class="swatch"></div>
+			<div id="a-86" class="swatch"></div>
+			<div id="a-87" class="swatch"></div>
+			<div id="a-88" class="swatch"></div>
+			<div id="a-89" class="swatch"></div>
+			<div id="a-90" class="swatch"></div>
+			<div id="a-91" class="swatch"></div>
+			<div id="a-92" class="swatch"></div>
+			<div id="a-93" class="swatch"></div>
+			<div id="a-94" class="swatch"></div>
+			<div id="a-95" class="swatch"></div>
+			<div id="a-96" class="swatch"></div>
+			<div id="a-97" class="swatch"></div>
+			<div id="a-98" class="swatch"></div>
+			<div id="a-99" class="swatch"></div>
+		</div>
+	</body>
+</html>
